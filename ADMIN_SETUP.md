@@ -1,4 +1,4 @@
-# Admin Setup Guide
+# Admin Setup Guide - AIDME
 
 ## How to Make Yourself an Admin
 
